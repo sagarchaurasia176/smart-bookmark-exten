@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <title>My Bookmarks - Smart Bookmark</title>
+</head>
+
+<body class="extension-body">
+  <!-- Header -->
+  <header class="extension-header">
+    <div class="header-content">
+      <h1 class="header-title">
+        <span class="header-icon">📌</span>
+        <span>Smart Bookmark</span>
+      </h1>
+      <nav class="header-nav">
+        <a href="index.html" class="nav-link">Add</a>
+        <a href="bookmarks.html" class="nav-link active">View All</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="extension-main">
+    <!-- Stats Cards -->
+    <section class="form-section">
+      <div class="bookmark-grid">
+        <div style="background: var(--primary-light); padding: 1rem; border-radius: var(--radius); text-align: center;">
+          <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Total</div>
+          <div id="totalCount" style="font-size: 1.75rem; font-weight: 700; color: var(--primary-color);">0</div>
+        </div>
+        <div style="background: #f3e8ff; padding: 1rem; border-radius: var(--radius); text-align: center;">
+          <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.5rem;">This Week</div>
+          <div id="weekCount" style="font-size: 1.75rem; font-weight: 700; color: #9333ea;">0</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter & Search Bar -->
+    <section class="search-section">
+      <div class="search-wrapper" style="margin-bottom: 0.75rem;">
+        <span class="search-icon">🔍</span>
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Search bookmarks..."
+          class="search-input">
+      </div>
+      <select id="sortSelect" class="form-input" style="cursor: pointer;">
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+        <option value="title">Title A-Z</option>
+      </select>
+    </section>
+
+    <!-- Bookmark List -->
+    <section class="bookmarks-section">
+      <div id="bookmarkList" style="display: flex; flex-direction: column; gap: 0.875rem;">
+        <!-- Bookmarks will be dynamically added here -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon">📭</div>
+        <p class="empty-text">No bookmarks yet!</p>
+        <p class="empty-subtext">Start adding bookmarks to see them here</p>
+        <a href="index.html" class="btn-primary" style="margin-top: 1.5rem; max-width: 250px; margin-left: auto; margin-right: auto;">
+          <span>➕</span> Add Your First Bookmark
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="bookmarks.js"></script>
+</body>
+
+</html>

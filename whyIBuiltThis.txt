@@ -1,0 +1,4 @@
+Smart Bookmark is a simple and intuitive bookmark management extension designed to 
+help you organize, access, and manage your saved links effortlessly.
+
+- actually I knew How to build the chrome extension so that's why I build just to showcase my skills

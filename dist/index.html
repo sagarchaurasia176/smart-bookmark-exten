@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <title>Smart Bookmark</title>
+</head>
+
+<body class="extension-body">
+  <!-- Header -->
+  <header class="extension-header">
+    <div class="header-content">
+      <h1 class="header-title">
+        <span class="header-icon">📌</span>
+        <span>Smart Bookmark</span>
+      </h1>
+      <nav class="header-nav">
+        <a href="index.html" class="nav-link active">Add</a>
+        <a href="bookmarks.html" class="nav-link">View All</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="extension-main">
+    <!-- Add Bookmark Form -->
+    <section class="form-section">
+      <h2 class="section-title">Add New Bookmark</h2>
+      <form id="bookmarkForm" class="bookmark-form">
+        <div class="form-group">
+          <label for="bookmarkTitle" class="form-label">Title</label>
+          <input 
+            type="text" 
+            id="bookmarkTitle" 
+            placeholder="Enter bookmark title" 
+            required
+            class="form-input">
+        </div>
+        <div class="form-group">
+          <label for="bookmarkUrl" class="form-label">URL</label>
+          <input 
+            type="url" 
+            id="bookmarkUrl" 
+            placeholder="https://example.com" 
+            required
+            class="form-input">
+        </div>
+        <button type="submit" class="btn-primary">
+          <span>➕</span> Add Bookmark
+        </button>
+      </form>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+      <div class="search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Search bookmarks..."
+          class="search-input">
+      </div>
+    </section>
+
+    <!-- Bookmark Grid -->
+    <section class="bookmarks-section">
+      <div id="bookmarkGrid" class="bookmark-grid">
+        <!-- Bookmarks will be dynamically added here -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon">📭</div>
+        <p class="empty-text">No bookmarks yet!</p>
+        <p class="empty-subtext">Add your first bookmark above</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
